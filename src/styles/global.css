@@ -821,6 +821,88 @@ html[lang="ja"] .menu-toggle {
   margin: 0;
 }
 
+.people {
+  margin-top: 2.75rem;
+}
+
+.people-title::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  margin-top: 0.75rem;
+  background: var(--gold);
+}
+
+.people-list,
+.people-grid {
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.people-list {
+  max-width: 46rem;
+}
+
+.people-list li {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--gold);
+}
+
+.people-list li:last-child {
+  border-bottom: 1px solid var(--gold);
+}
+
+.people-name {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.people-role {
+  margin: 0.2rem 0 0;
+  color: var(--forest);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.people-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.75rem 1.35rem;
+}
+
+.people-grid li {
+  flex: 0 1 16.5rem;
+  width: 100%;
+  max-width: 16.5rem;
+  overflow: hidden;
+}
+
+.people-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center center;
+  margin-bottom: 0.85rem;
+  outline: 1px solid rgba(196, 161, 118, 0.7);
+  outline-offset: -1px;
+}
+
+.people-grid .people-name::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 1px;
+  margin-top: 0.7rem;
+  background: var(--gold);
+}
+
 .schedule {
   display: grid;
   gap: 1.25rem;
@@ -1280,6 +1362,7 @@ html[lang="ja"] .menu-toggle {
   .pillar:not(.pillar-note):hover .pillar-photo,
   .purpose-card:hover img,
   .gallery-grid figure:hover img,
+  .people-grid li:hover img,
   .event-card:hover img,
   .split:hover .split-media,
   .programme-row:hover .split-media {
