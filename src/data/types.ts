@@ -55,6 +55,13 @@ export interface ImageBreak {
   caption: string;
 }
 
+export interface Person {
+  name: string;
+  designation: string;
+  src?: string;
+  alt?: string;
+}
+
 export interface SectionHeading {
   kicker: string;
   title: string;
@@ -100,13 +107,11 @@ export interface SiteContent {
   organization: {
     kicker: string;
     title: string;
-    nameLabel: string;
-    name: string;
     organizationLabel: string;
     organization: string;
-    designationLabel: string;
-    designation: string;
     phoneLabel: string;
+    peopleHeading: string;
+    people: Person[];
     phone: string;
     phoneHref: string;
     emailLabel: string;
